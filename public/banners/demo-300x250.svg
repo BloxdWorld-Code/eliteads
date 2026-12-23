@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="250" viewBox="0 0 300 250">
+  <rect width="300" height="250" fill="#0f172a" rx="6"/>
+  <rect x="2" y="2" width="296" height="246" fill="none" stroke="#38bdf8" stroke-width="2" rx="5"/>
+  <polygon points="150,28 172,50 150,72 128,50" fill="#38bdf8"/>
+  <text x="150" y="108" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+    ELITEADS
+  </text>
+  <text x="150" y="134" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">
+    Pure SVG Ad Network.
+  </text>
+  <text x="150" y="154" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">
+    Zero Bloat. Instant Embeds.
+  </text>
+  <rect x="75" y="182" width="150" height="40" fill="#38bdf8" rx="4"/>
+  <text x="150" y="207" fill="#0f172a" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    START CAMPAIGN
+  </text>
+</svg>

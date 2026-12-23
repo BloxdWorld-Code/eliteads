@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="728" height="90" viewBox="0 0 728 90">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062822"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="728" height="90" fill="url(#bg-grad)" rx="6"/>
+  <rect x="2" y="2" width="724" height="86" fill="none" stroke="#34d399" stroke-width="2" rx="5"/>
+  <!-- Pure Vector Crescent & Star Emblem -->
+  <circle cx="48" cy="45" r="22" fill="#064e3b"/>
+  <path d="M52 31 A14 14 0 1 0 58 56 A11 11 0 1 1 52 31 Z" fill="#34d399"/>
+  <polygon points="57,36 58.5,40 62.5,40 59.3,42.5 60.5,46.5 57,44 53.5,46.5 54.7,42.5 51.5,40 55.5,40" fill="#fbbf24"/>
+  <!-- Ad Copy -->
+  <text x="86" y="40" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="700">
+    IFTARFINDER
+  </text>
+  <text x="86" y="63" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">
+    Use IftarFinder to find your local iftar timings
+  </text>
+  <!-- CTA Button -->
+  <rect x="556" y="25" width="146" height="40" fill="#34d399" rx="5"/>
+  <text x="629" y="50" fill="#062822" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" text-anchor="middle">
+    CHECK TIMINGS
+  </text>
+</svg>

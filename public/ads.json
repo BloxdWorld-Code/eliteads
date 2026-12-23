@@ -4,7 +4,7 @@
     "advertiser": "EliteAds Network",
     "size": "728x90",
     "svgPath": "./banners/demo-728x90.svg",
-    "targetUrl": "mailto:EliteAdss@proton.me?subject=Ad%20Campaign%20Request",
+    "targetUrl": "mailto:EliteAds@proton.me?subject=Ad%20Campaign%20Request",
     "active": true
   },
   {
@@ -12,7 +12,15 @@
     "advertiser": "EliteAds Network",
     "size": "300x250",
     "svgPath": "./banners/demo-300x250.svg",
-    "targetUrl": "mailto:EliteAdss@proton.me?subject=Ad%20Campaign%20Request",
+    "targetUrl": "mailto:EliteAds@proton.me?subject=Ad%20Campaign%20Request",
+    "active": true
+  },
+  {
+    "id": "elite-default-3",
+    "advertiser": "EliteAds Network",
+    "size": "160x600",
+    "svgPath": "./banners/demo-160x600.svg",
+    "targetUrl": "mailto:EliteAds@proton.me?subject=Ad%20Campaign%20Request",
     "active": true
   }
 ]

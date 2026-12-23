@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    html, body { margin: 0; padding: 0; overflow: hidden; background: transparent; }
+    a { display: block; width: 100%; height: 100%; text-decoration: none; }
+    object, img { width: 100%; height: 100%; border: 0; pointer-events: none; display: block; }
+  </style>
+</head>
+<body>
+  <a id="ad-link" target="_blank" rel="noopener noreferrer">
+    <img id="ad-graphic" alt="Advertisement" />
+  </a>
+
+  <script>
+    (async () => {
+      const params = new URLSearchParams(window.location.search);
+      const size = params.get('size') || '728x90';
+      const specificId = params.get('id');
+
+      try {
+        const res = await fetch('./ads.json', { cache: 'no-store' });
+        const ads = await res.json();
+        const pool = ads.filter(ad => ad.active && (specificId ? ad.id === specificId : ad.size === size));
+
+        if (pool.length > 0) {
+          const chosen = pool[Math.floor(Math.random() * pool.length)];
+          document.getElementById('ad-link').href = chosen.targetUrl;
+          document.getElementById('ad-graphic').src = chosen.svgPath;
+        }
+      } catch (err) {
+        console.error('EliteAds load error:', err);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import './styles.css';
 
 type BannerSize = '728x90' | '300x250' | '160x600';

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="600" viewBox="0 0 160 600">
+  <rect width="160" height="600" fill="#0f172a" rx="6"/>
+  <rect x="2" y="2" width="156" height="596" fill="none" stroke="#38bdf8" stroke-width="2" rx="5"/>
+  <polygon points="80,55 104,79 80,103 56,79" fill="#38bdf8"/>
+  <text x="80" y="155" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    ELITEADS
+  </text>
+  <text x="80" y="210" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">
+    Crisp Vector
+  </text>
+  <text x="80" y="232" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">
+    Ad Hosting
+  </text>
+  <text x="80" y="254" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">
+    On GitHub
+  </text>
+  <rect x="20" y="490" width="120" height="44" fill="#38bdf8" rx="4"/>
+  <text x="80" y="517" fill="#0f172a" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    BOOK SLOT
+  </text>
+</svg>
